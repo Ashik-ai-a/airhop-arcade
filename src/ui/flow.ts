@@ -364,6 +364,9 @@ app.register('intro', ({ gameId, next }: { gameId: GameId; next: () => void }) =
     <h1>${esc(g.name)}</h1>
     <p>${esc(g.tagline)}</p>
     <div class="steps card">${g.steps.map((s) => `<div>${esc(s)}</div>`).join('')}</div>
+    ${app.p.settings.inputMode === 'touch'
+      ? `<p class="small">👆 Touch mode: ${g.controls === 'position' ? 'drag your finger where your hand would go' : 'press and hold the hand-sign buttons'}.</p>`
+      : ''}
     <button class="btn btn-big btn-wide">▶ Got it, let’s go</button>
   </div></div>`);
   node.querySelector<HTMLButtonElement>('button')!.onclick = next;

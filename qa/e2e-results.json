@@ -1,5 +1,5 @@
 {
-  "date": "2026-10-10T09:36:34.178Z",
+  "date": "2026-10-10T10:08:31.377Z",
   "results": [
     {
       "name": "splash shows logo",
@@ -44,7 +44,7 @@
     {
       "name": "hand model running on camera frames",
       "ok": true,
-      "detail": "model 54.6 ms/frame, tracking 20 Hz, render 43 fps (headless, software GPU)"
+      "detail": "model 159.9 ms/frame, tracking 16 Hz, render 31 fps (headless, software GPU)"
     },
     {
       "name": "calibration shows \"show your hand\" when no hand is visible",
@@ -149,12 +149,12 @@
     {
       "name": "Reflex Rush: correct signs score and keep lives",
       "ok": true,
-      "detail": "{\"score\":7719,\"lives\":3,\"hits\":24,\"level\":4,\"cards\":24}"
+      "detail": "{\"score\":5230,\"lives\":3,\"hits\":21,\"level\":3,\"cards\":21}"
     },
     {
       "name": "Reflex Rush: red trap cards appear in level 2",
       "ok": true,
-      "detail": "level 4, 24 cards"
+      "detail": "level 3, 21 cards"
     },
     {
       "name": "Reflex Rush: freezing loses lives and ends the run",

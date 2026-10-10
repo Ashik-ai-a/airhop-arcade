@@ -29,10 +29,10 @@ function animatePip(c: HTMLCanvasElement, skin: string, size = 0.32): () => void
 // ---------------- Splash ----------------
 app.register('splash', () => {
   const node = el(`<div class="screen center splash">
-    <canvas></canvas>
+    <img class="mark" src="./icon.svg" alt="" />
     <div class="logo">AirHop<br><span>Arcade</span></div>
     <p>Your hand is the controller</p></div>`);
-  const stop = animatePip(node.querySelector('canvas')!, app.p.skin);
+  const stop = () => {};
   const timer = setTimeout(() => app.go(app.p.ageBand ? 'home' : 'age'), 1400);
   node.addEventListener('click', () => { clearTimeout(timer); app.go(app.p.ageBand ? 'home' : 'age'); });
   return { node, cleanup: () => { stop(); clearTimeout(timer); } };
