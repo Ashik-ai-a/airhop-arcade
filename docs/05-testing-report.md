@@ -41,7 +41,9 @@
 4. **Privacy finding:** the MediaPipe web bundle attempts telemetry to `odml.pa.googleapis.com`. The app's **Content Security Policy blocks it** (verified, 2 blocked attempts). The CSP must stay in place; this is documented in the privacy policy draft.
 5. **The Ads SDK merged Privacy Sandbox permissions** (`ACCESS_ADSERVICES_*`) into the APK. Removed and verified with `aapt`.
 6. Button font inheritance and the touch-mode intro text.
-7. **CSP vs Capacitor:** the bridge needs inline scripts, so script-src allows `'unsafe-inline'`. Remote script origins remain blocked.
+6b. **Real AdMob SDK on Android** initialised and loaded a Google *sample* rewarded ad (`onRewardedVideoAdLoaded` in logcat).
+7. **Launch felt janky** (user report): a white WebView flash, a light system splash, the native splash closing before the app was ready, late font swap, and a 249 KB startup bundle. Fixes: dark window, WebView and Android 12 splash colours; the native splash is held until fonts load and the first frame paints, then cross-fades (300 ms); MediaPipe is lazy-loaded (startup JS is now **96 KB**); and the splash animation is staggered, transform/opacity-only and fades out instead of hard-cutting. Verified frame by frame on the emulator (`qa/android/launch-sequence.png`). On the emulator, the JS bundle now arrives about 1.1 s after launch instead of about 11 s.
+8. **CSP vs Capacitor:** the bridge needs inline scripts, so script-src allows `'unsafe-inline'`. Remote script origins remain blocked.
 
 ## Measured performance (honest caveats)
 | Environment | Model time / frame | Tracking rate | Render |

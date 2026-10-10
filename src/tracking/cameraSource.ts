@@ -1,4 +1,4 @@
-import { FilesetResolver, HandLandmarker } from '@mediapipe/tasks-vision';
+import type { HandLandmarker } from '@mediapipe/tasks-vision';
 import { classifyGesture, handSize, palmCenter } from './gestures';
 import type { HandSample, HandSource } from './types';
 
@@ -19,6 +19,8 @@ let landmarkerPromise: Promise<HandLandmarker> | null = null;
 export function loadLandmarker(): Promise<HandLandmarker> {
   if (!landmarkerPromise) {
     landmarkerPromise = (async () => {
+      // Lazy-loaded: keeps ~155 KB of vision code out of app startup.
+      const { FilesetResolver, HandLandmarker } = await import('@mediapipe/tasks-vision');
       const fileset = await FilesetResolver.forVisionTasks(`${BASE}mediapipe/wasm`);
       const opts = (delegate: 'GPU' | 'CPU') => ({
         baseOptions: { modelAssetPath: `${BASE}models/hand_landmarker.task`, delegate },

@@ -1,5 +1,5 @@
 {
-  "date": "2026-10-10T10:08:31.377Z",
+  "date": "2026-10-10T10:19:38.877Z",
   "results": [
     {
       "name": "splash shows logo",
@@ -44,7 +44,7 @@
     {
       "name": "hand model running on camera frames",
       "ok": true,
-      "detail": "model 159.9 ms/frame, tracking 16 Hz, render 31 fps (headless, software GPU)"
+      "detail": "model 372.9 ms/frame, tracking 16 Hz, render 30 fps (headless, software GPU)"
     },
     {
       "name": "calibration shows \"show your hand\" when no hand is visible",
@@ -124,7 +124,7 @@
     {
       "name": "Play again restarts immediately",
       "ok": true,
-      "detail": "3 ms"
+      "detail": "9 ms"
     },
     {
       "name": "Super Save: glove on target saves shots",
@@ -149,12 +149,12 @@
     {
       "name": "Reflex Rush: correct signs score and keep lives",
       "ok": true,
-      "detail": "{\"score\":5230,\"lives\":3,\"hits\":21,\"level\":3,\"cards\":21}"
+      "detail": "{\"score\":7397,\"lives\":3,\"hits\":24,\"level\":4,\"cards\":24}"
     },
     {
       "name": "Reflex Rush: red trap cards appear in level 2",
       "ok": true,
-      "detail": "level 3, 21 cards"
+      "detail": "level 4, 24 cards"
     },
     {
       "name": "Reflex Rush: freezing loses lives and ends the run",

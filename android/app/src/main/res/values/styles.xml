@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="airhop_night">#14163A</color>
 
     <!-- Base application theme. -->
     <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
@@ -13,10 +14,19 @@
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>
         <item name="android:background">@null</item>
+        <!-- Dark window behind the WebView: no light flash during the hand-over -->
+        <item name="android:windowBackground">@color/airhop_night</item>
+        <item name="android:statusBarColor">@color/airhop_night</item>
+        <item name="android:navigationBarColor">@color/airhop_night</item>
     </style>
 
 
     <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
         <item name="android:background">@drawable/splash</item>
+        <!-- Android 12+ system splash: brand icon on the app's own dark navy,
+             so launch -> splash -> app is one continuous dark scene. -->
+        <item name="windowSplashScreenBackground">@color/airhop_night</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/airhop_night</item>
+        <item name="postSplashScreenTheme">@style/AppTheme.NoActionBar</item>
     </style>
 </resources>

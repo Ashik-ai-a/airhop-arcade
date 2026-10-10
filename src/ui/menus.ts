@@ -29,13 +29,20 @@ function animatePip(c: HTMLCanvasElement, skin: string, size = 0.32): () => void
 // ---------------- Splash ----------------
 app.register('splash', () => {
   const node = el(`<div class="screen center splash">
-    <img class="mark" src="./icon.svg" alt="" />
+    <img class="mark" src="./icon.svg" alt="" decoding="sync" />
     <div class="logo">AirHop<br><span>Arcade</span></div>
-    <p>Your hand is the controller</p></div>`);
-  const stop = () => {};
-  const timer = setTimeout(() => app.go(app.p.ageBand ? 'home' : 'age'), 1400);
-  node.addEventListener('click', () => { clearTimeout(timer); app.go(app.p.ageBand ? 'home' : 'age'); });
-  return { node, cleanup: () => { stop(); clearTimeout(timer); } };
+    <p class="tag">Your hand is the controller</p></div>`);
+  const reduced = app.p.settings.reducedMotion;
+  let done = false;
+  const next = () => {
+    if (done) return;
+    done = true;
+    node.classList.add('out'); // fade out, then switch (no hard cut)
+    setTimeout(() => app.go(app.p.ageBand ? 'home' : 'age'), reduced ? 0 : 260);
+  };
+  const timer = setTimeout(next, reduced ? 600 : 1500);
+  node.addEventListener('click', next);
+  return { node, cleanup: () => clearTimeout(timer) };
 });
 
 // ---------------- Neutral age screen ----------------
