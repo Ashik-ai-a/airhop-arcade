@@ -1,0 +1,13 @@
+node_modules/
+dist/
+public/mediapipe/
+public/models/
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.keystore
+*.jks
+.env
+coverage/
+qa/screens/

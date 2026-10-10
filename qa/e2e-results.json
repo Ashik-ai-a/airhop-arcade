@@ -1,0 +1,214 @@
+{
+  "date": "2026-10-10T09:36:34.178Z",
+  "results": [
+    {
+      "name": "splash shows logo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "neutral age screen on first launch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "age: Continue disabled until a year is typed (nothing pre-filled)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home after age screen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "only the age band is stored (no birth year)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "camera is OFF on menus",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "camera explainer shown before any permission request",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "camera + on-device hand model start (fake camera)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hand model running on camera frames",
+      "ok": true,
+      "detail": "model 54.6 ms/frame, tracking 20 Hz, render 43 fps (headless, software GPU)"
+    },
+    {
+      "name": "calibration shows \"show your hand\" when no hand is visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first-play intro",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "countdown waits for a visible hand (camera mode)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "camera switched off after leaving the game",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "camera stream released (no live tracks)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "AirHop: steering through gaps scores points",
+      "ok": true,
+      "detail": "6 gates in ~14 s"
+    },
+    {
+      "name": "AirHop: crash leads to results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "results show score, best and sparks",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rewarded continue offered (dev simulated ad)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "closing the ad early gives NO reward",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "continue button can be retried after an early close",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "watching the ad to completion continues the run",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "continue is offered only once per run",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "run counted once despite continue",
+      "ok": true,
+      "detail": "plays=1"
+    },
+    {
+      "name": "best score saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Play again restarts immediately",
+      "ok": true,
+      "detail": "3 ms"
+    },
+    {
+      "name": "Super Save: glove on target saves shots",
+      "ok": true,
+      "detail": "5 saves"
+    },
+    {
+      "name": "Super Save: missing shots ends the run",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first gesture game opens hand-sign practice",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hand-sign practice completes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reflex Rush: correct signs score and keep lives",
+      "ok": true,
+      "detail": "{\"score\":7719,\"lives\":3,\"hits\":24,\"level\":4,\"cards\":24}"
+    },
+    {
+      "name": "Reflex Rush: red trap cards appear in level 2",
+      "ok": true,
+      "detail": "level 4, 24 cards"
+    },
+    {
+      "name": "Reflex Rush: freezing loses lives and ends the run",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Echo Hands: repeating the chain grows it without losing lives",
+      "ok": true,
+      "detail": "{\"best\":5,\"lives\":3}"
+    },
+    {
+      "name": "party turn 1 ends after 10 shots",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "both players face the identical first shot (fair seed)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "final standings shown (tie handled)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "achievements were earned and saved",
+      "ok": true,
+      "detail": "first_flight, reflex_streak_10, reflex_fast"
+    },
+    {
+      "name": "progress persists across app restarts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no third-party network requests from the game",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "MediaPipe telemetry call is blocked by the Content Security Policy",
+      "ok": true,
+      "detail": "2 blocked attempt(s)"
+    },
+    {
+      "name": "no uncaught JavaScript errors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": [
+    "Connecting to 'https://odml.pa.googleapis.com/v1/log' violates the following Content Security Policy directive: \"connect-src 'self' blob: data:\". The action has been blocked.",
+    "Fetch API cannot load https://odml.pa.googleapis.com/v1/log. Refused to connect because it violates the document's Content Security Policy."
+  ]
+}
