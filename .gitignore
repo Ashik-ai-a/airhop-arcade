@@ -11,3 +11,4 @@ android/local.properties
 .env
 coverage/
 qa/screens/
+apk/

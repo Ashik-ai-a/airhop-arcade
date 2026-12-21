@@ -1,6 +1,7 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "airhop-dev", "runtimeExecutable": "npx", "runtimeArgs": ["vite", "--port", "5173", "--strictPort"], "port": 5173 }
+    { "name": "airhop-dev", "runtimeExecutable": "npx", "runtimeArgs": ["vite", "--port", "5173", "--strictPort"], "port": 5173 },
+    { "name": "they-static", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "5199", "--directory", "C:/Users/ASHIKPOOJARY/Desktop/They"], "port": 5199 }
   ]
 }
